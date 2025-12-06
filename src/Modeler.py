@@ -1,6 +1,7 @@
 import numpy as np
 import pandas as pd
 from scipy.special import expit
+# Helps with sigmoid method
 
 class Modeler:
     def __init__(self, data: pd.DataFrame, target: str):
